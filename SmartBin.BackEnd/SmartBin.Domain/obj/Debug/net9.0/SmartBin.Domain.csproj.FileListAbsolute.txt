@@ -1,0 +1,11 @@
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\bin\Debug\net9.0\SmartBin.Domain.deps.json
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\bin\Debug\net9.0\SmartBin.Domain.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\bin\Debug\net9.0\SmartBin.Domain.pdb
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.AssemblyInfoInputs.cache
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.AssemblyInfo.cs
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\refint\SmartBin.Domain.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\SmartBin.Domain.pdb
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Domain\obj\Debug\net9.0\ref\SmartBin.Domain.dll

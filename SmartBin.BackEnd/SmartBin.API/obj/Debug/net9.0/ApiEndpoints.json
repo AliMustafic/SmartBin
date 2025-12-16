@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "SmartBin.API.Controllers.TelemetryController",
+    "Method": "PostTelemetry",
+    "RelativePath": "api/Telemetry",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartBin.API.Models.BinTelemetryDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartBin.API.Controllers.TelemetryController",
+    "Method": "GetLatest",
+    "RelativePath": "api/Telemetry/latest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "SmartBin.Domain.Entities.BinTelemetry",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

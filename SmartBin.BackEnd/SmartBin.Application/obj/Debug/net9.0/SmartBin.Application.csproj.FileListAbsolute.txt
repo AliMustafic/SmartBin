@@ -1,0 +1,15 @@
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\bin\Debug\net9.0\SmartBin.Application.deps.json
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\bin\Debug\net9.0\SmartBin.Application.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\bin\Debug\net9.0\SmartBin.Application.pdb
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\bin\Debug\net9.0\SmartBin.Domain.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\bin\Debug\net9.0\SmartBin.Domain.pdb
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.csproj.AssemblyReference.cache
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.AssemblyInfoInputs.cache
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.AssemblyInfo.cs
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.csproj.CoreCompileInputs.cache
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.609E4C16.Up2Date
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\refint\SmartBin.Application.dll
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\SmartBin.Application.pdb
+C:\Users\HOME\OneDrive - Faculty of Information Technologies\Desktop\SmartBin\SmartBin.BackEnd\SmartBin.Application\obj\Debug\net9.0\ref\SmartBin.Application.dll

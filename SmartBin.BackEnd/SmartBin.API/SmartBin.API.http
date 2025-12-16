@@ -1,0 +1,17 @@
+@SmartBin_API_HostAddress = http://localhost:5000
+
+GET {{SmartBin_API_HostAddress}}/api/telemetry/latest
+Accept: application/json
+
+###
+
+POST {{SmartBin_API_HostAddress}}/api/telemetry
+Content-Type: application/json
+
+{
+  "distanceCm": 12.3,
+  "latitude": 43.18,
+  "longitude": 17.50
+}
+
+###

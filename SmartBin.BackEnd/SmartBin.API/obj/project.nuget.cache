@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZmXB4QtVE+k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HOME\\OneDrive - Faculty of Information Technologies\\Desktop\\SmartBin\\SmartBin.BackEnd\\SmartBin.API\\SmartBin.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HOME\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\HOME\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
