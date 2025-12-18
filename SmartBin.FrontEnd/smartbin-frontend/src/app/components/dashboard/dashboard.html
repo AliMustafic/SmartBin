@@ -1,0 +1,10 @@
+<div *ngIf="latest as t">
+  <h2>SmartBin status</h2>
+  <p>Distance: {{ t.distanceCm | number:'1.0-2' }} cm</p>
+  <p>Fill: {{ t.fillPercent | number:'1.0-0' }} %</p> <!-- NOVO -->
+  <p>Latitude: {{ t.latitude ?? 'no fix' }}</p>
+  <p>Longitude: {{ t.longitude ?? 'no fix' }}</p>
+  <p>Time (UTC): {{ t.timestampUtc | date: 'medium' }}</p>
+</div>
+
+<app-map></app-map>

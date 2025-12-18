@@ -1,0 +1,13 @@
+.alarm-icon {
+  background: radial-gradient(circle at 30% 30%, #ffdddd, #ff0000);
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  text-align: center;
+  line-height: 34px;
+  font-weight: bold;
+  border: 2px solid #ffd700;
+  box-shadow: 0 0 5px rgba(249, 11, 11, 0.5);
+  font-size: 24px;
+}
