@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartBin.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2dc44ce906ad42370eb9c80c97e38ce581619a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartBin.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartBin.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
